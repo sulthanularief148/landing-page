@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+:root {
+  --primary-color: #4d154a;
+  --secondary-color: ; 
+  --background-color: #f7efe8;
+  --header-text: #1c1c1c;
+  --popup-text: #0064a0;
+}
