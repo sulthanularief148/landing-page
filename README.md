@@ -1,5 +1,7 @@
 # Landing Page — Slack-Inspired UI Clone
 
+**Live:** [landing-page-zeta-six-95.vercel.app](https://landing-page-zeta-six-95.vercel.app)
+
 A responsive marketing landing page modelled on Slack's homepage, built with React 19, Vite 6 and Tailwind CSS 4. A front-end practice project focused on component structure, data-driven content and responsive layout.
 
 > This is a learning project. It is not affiliated with or endorsed by Slack; brand names and logos belong to their owners and are used only for practice.
